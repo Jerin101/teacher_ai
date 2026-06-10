@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Teacher AI Assistant</title>
+</head>
+<body>
+
+    <h1>Teacher AI Assistant</h1>
+
+    <form method="POST">
+        <input type="text" name="topic" placeholder="Enter topic" required>
+        <button type="submit">Generate</button>
+    </form>
+
+    {% if lesson %}
+    <hr>
+    <h2>Lesson Plan</h2>
+    <pre>{{ lesson }}</pre>
+    {% endif %}
+
+</body>
+</html>
